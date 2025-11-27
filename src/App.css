@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+header ul li {
+    @apply w-full px-2;
+}
+.bg-primary{
+    
+
+}
+.bg-secodary{
+    background: rgb(28, 26, 26);
+    
+}
+
+    
+
+.mobile-nav  {
+    @apply fixed top-10 right-9     h-1/4 
+}
+.mobile-nav li{
+      @apply  text-center   h-full 
+}
+btn{
+    @apply border-2 border-red-600 rounded-md  md:w-28 bg-gradient-to-r from-red-700 to-violet-600 hover:text-white
+}
+html{
+    scroll-behavior: smooth;
+}
